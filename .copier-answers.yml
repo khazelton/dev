@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier. Do not edit manually.
+_commit: v0.2.17
+_src_path: gh:jlevy/simple-modern-uv
+package_author_email: kh@aktis.org
+package_author_name: khazelton
+package_description: changeme
+package_github_org: khazelton
+package_module: dev
+package_name: dev
